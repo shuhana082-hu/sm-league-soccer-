@@ -87,7 +87,7 @@ jobs:
                   versionName '1.0'
               }
               androidResources {
-                  noCompress 'js', 'html', 'png', 'json'
+                  noCompress 'js', 'html', 'png', 'jpg', 'json', 'mp4'
               }
               buildTypes {
                   release { minifyEnabled false }
@@ -102,7 +102,7 @@ jobs:
               <uses-permission android:name="android.permission.INTERNET" />
               <application
                   android:largeHeap="true"
-                  android:label="Football 3D"
+                  android:label="BD League Soccer"
                   android:icon="@mipmap/ic_launcher"
                   android:hardwareAccelerated="true"
                   android:allowBackup="false"
